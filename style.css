@@ -19,7 +19,7 @@ header, footer {
     background-color: #1f3a5f;
     color: white;
     text-align: center;
-    padding: 1rem;
+    padding: 1rem 1.5rem;
 }
 
 /* ===== Flexbox navbar ===== */
@@ -28,19 +28,22 @@ header, footer {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 1rem;
-    margin-bottom: 1rem;
+    gap: 0.75rem 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto 1rem;
 }
 
 .logo {
     font-size: 1.25rem;
     font-weight: bold;
+    white-space: nowrap;
 }
 
 nav ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
+    justify-content: flex-end;
+    gap: 0.5rem 1rem;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -49,6 +52,7 @@ nav ul {
 nav a {
     color: white;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 nav a:hover { text-decoration: underline; }
@@ -164,6 +168,147 @@ button {
 }
 
 button:hover { background-color: #2f5d8a; }
+
+/* Header ke andar wala theme button alag dikhe */
+header button {
+    background-color: white;
+    color: #1f3a5f;
+    margin-top: 0.5rem;
+}
+
+header button:hover {
+    background-color: #dbe6f5;
+}
+
+/* ===== To-do list ===== */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.todo-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.todo-form input {
+    flex: 1;
+    max-width: none;
+}
+
+.todo-form button {
+    margin-top: 0;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+.todo-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    margin-bottom: 0.5rem;
+    background-color: #eef3f9;
+    border-radius: 6px;
+}
+
+.todo-list li.done span {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.todo-list button {
+    margin-top: 0;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.9rem;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.todo-list .remove-btn {
+    background-color: #b3261e;
+}
+
+.todo-list .remove-btn:hover {
+    background-color: #8c1d18;
+}
+
+/* ===== Dark mode (JavaScript "dark" class lagata hai) ===== */
+body.dark {
+    background-color: #121826;
+    color: #e6e6e6;
+}
+
+body.dark section {
+    background-color: #1c2538;
+    border-color: #2f3b55;
+}
+
+body.dark article,
+body.dark .card {
+    background-color: #25314a;
+}
+
+body.dark .card {
+    border-color: #2f3b55;
+}
+
+body.dark h2,
+body.dark .card h3 {
+    color: #8ab4f8;
+}
+
+body.dark h2 {
+    border-bottom-color: #8ab4f8;
+}
+
+body.dark tbody tr:nth-child(even) {
+    background-color: #25314a;
+}
+
+body.dark th,
+body.dark td {
+    border-color: #2f3b55;
+}
+
+body.dark a {
+    color: #8ab4f8;
+}
+
+body.dark header a,
+body.dark footer a {
+    color: white;
+}
+
+body.dark .todo-list li {
+    background-color: #25314a;
+}
+
+body.dark .todo-list li.done span {
+    color: #9aa4b5;
+}
+
+/* ===== Phone (767px tak): navbar beech mein ===== */
+@media (max-width: 767px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
 
 /* ===== Bade screen (768px aur upar) ===== */
 @media (min-width: 768px) {
