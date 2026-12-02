@@ -5,6 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>My Semantic HTML Website</title>
+    <link rel="icon" href="data:,">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -22,19 +23,22 @@
                     <li><a href="#goals">Goals</a></li>
                     <li><a href="#interests">Interests</a></li>
                     <li><a href="#timetable">Timetable</a></li>
+                    <li><a href="#todo">To-Do</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
 
-        <h1>My Personal Profile</h1>
+        <h1 id="title">My Personal Profile</h1>
         <p>Welcome to my personal website!</p>
+
+        <button id="theme-btn" type="button">Switch to Dark Mode</button>
     </header>
 
     <!-- Main -->
     <main>
 
-        <!-- 1. About: intro + photo side by side -->
+        <!-- 1. About -->
         <section id="about">
             <h2>About Me</h2>
 
@@ -59,7 +63,7 @@
             </div>
         </section>
 
-        <!-- 2. Skills: 3 cards in a grid -->
+        <!-- 2. Skills -->
         <section id="skills">
             <h2>My Skills</h2>
 
@@ -96,7 +100,7 @@
             </article>
         </section>
 
-        <!-- 4. Interests: shown as tags -->
+        <!-- 4. Interests -->
         <section id="interests">
             <h2>My Interests</h2>
 
@@ -162,7 +166,22 @@
             </div>
         </section>
 
-        <!-- 6. Resources -->
+        <!-- 6. To-do list -->
+        <section id="todo">
+            <h2>My To-Do List</h2>
+
+            <form id="todo-form" class="todo-form">
+                <label for="todo-input" class="visually-hidden">New task</label>
+                <input type="text" id="todo-input" placeholder="Write a task..." required>
+                <button type="submit">Add</button>
+            </form>
+
+            <ul id="todo-list" class="todo-list"></ul>
+
+            <p id="todo-count"></p>
+        </section>
+
+        <!-- 7. Resources -->
         <section id="resources">
             <h2>Learn HTML</h2>
 
@@ -180,7 +199,7 @@
                 width="600">
         </section>
 
-        <!-- 7. Contact (last section) -->
+        <!-- 8. Contact -->
         <section id="contact">
             <h2>Contact Me</h2>
 
@@ -214,5 +233,6 @@
         <p>Thank you for visiting my personal website!</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
