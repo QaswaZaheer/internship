@@ -1,0 +1,150 @@
+* { box-sizing: border-box; }
+
+:root {
+    --navy: #0f172a;
+    --purple: #6d28d9;
+    --purple-dark: #4c1d95;
+    --pink: #ec4899;
+    --gold: #f59e0b;
+    --bg: #f1f5f9;
+    --text: #1e293b;
+    --green: #16a34a;
+    --orange: #ea580c;
+    --red: #dc2626;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background: linear-gradient(180deg, #ede9fe 0%, var(--bg) 300px);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(135deg, var(--navy), var(--purple-dark) 55%, var(--purple));
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 5px solid var(--gold);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 0.4rem 0 0;
+    color: #ddd6fe;
+}
+
+/* ===== Main card ===== */
+main {
+    max-width: 760px;
+    margin: -1.5rem auto 1.5rem;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(76, 29, 149, 0.18);
+}
+
+h2 {
+    color: var(--purple);
+    margin-top: 0;
+    padding-bottom: 0.3rem;
+    border-bottom: 3px solid var(--gold);
+    display: inline-block;
+}
+
+/* ===== Summary cards ===== */
+.stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.stat {
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: white;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(109, 40, 217, 0.25);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #fce7f3;
+}
+
+/* ===== Table ===== */
+.table-wrap { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.7rem 0.85rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+thead th {
+    background-color: var(--navy);
+    color: white;
+}
+
+tbody tr:nth-child(even) { background-color: #f5f3ff; }
+tbody tr:hover { background-color: #ede9fe; }
+
+tfoot td {
+    font-weight: bold;
+    background-color: #fef3c7;
+    border-top: 3px solid var(--gold);
+}
+
+/* ===== Grade badges ===== */
+.badge {
+    display: inline-block;
+    min-width: 2.5rem;
+    padding: 0.15rem 0.7rem;
+    border-radius: 999px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+
+.badge.good { background-color: var(--green); }
+.badge.okay { background-color: var(--orange); }
+.badge.low  { background-color: var(--red); }
+
+/* ===== Footer ===== */
+footer {
+    background-color: var(--navy);
+    color: #c4b5fd;
+    text-align: center;
+    padding: 1.25rem;
+    border-top: 5px solid var(--gold);
+}
+
+footer p { margin: 0; }
+
+/* ===== Bade screen ===== */
+@media (min-width: 640px) {
+    .stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
